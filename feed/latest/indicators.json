@@ -3,25 +3,25 @@
     "instrument": "BTCUSD"
   },
   "NAS100": {
-    "atr14": 776.861,
-    "atr14_pct": 2.843,
+    "atr14": 776.8698,
+    "atr14_pct": 2.839,
     "derived_from": "yahoo:^NDX:1d",
     "ema": {
-      "ema20": 27298.9773,
-      "ema50": 28214.7525,
-      "ema9": 26968.7115,
+      "ema20": 27302.6652,
+      "ema50": 28214.3751,
+      "ema9": 26976.4583,
       "state": "bearish stack (9<20<50)"
     },
     "instrument": "NAS100",
     "intraday_from": "yahoo:^NDX:5m",
     "intraday_window": {
-      "bars": 21,
+      "bars": 66,
       "kind": "us_rth"
     },
     "macd": {
-      "hist": 145.0031,
-      "macd": -521.1314,
-      "signal": -666.1345,
+      "hist": 147.4666,
+      "macd": -518.0236,
+      "signal": -665.4902,
       "state": "bullish"
     },
     "opening_range_15m": {
@@ -30,38 +30,38 @@
       "low": 27257.3203,
       "minutes": 15
     },
-    "rsi14": 48.17,
+    "rsi14": 48.43,
     "timeframe": "1d",
-    "vwap_session": 27342.6243,
-    "vwap_state": "below"
+    "vwap_session": 27379.6662,
+    "vwap_state": "above"
   },
   "XAUUSD": {
-    "atr14": 111.7751,
-    "atr14_pct": 3.044,
+    "atr14": 106.7968,
+    "atr14_pct": 2.903,
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "derived_from": "yahoo:GC=F:1d",
     "ema": {
-      "ema20": 3767.9897,
-      "ema50": 3956.0518,
-      "ema9": 3666.0422,
+      "ema20": 3760.1633,
+      "ema50": 3944.9736,
+      "ema9": 3669.8458,
       "state": "bearish stack (9<20<50)"
     },
     "instrument": "XAUUSD",
     "intraday_from": "yahoo:GC=F:5m",
     "intraday_window": {
-      "bars": 193,
+      "bars": 32,
       "kind": "utc_day"
     },
     "macd": {
-      "hist": -1.5331,
-      "macd": -123.9279,
-      "signal": -122.3948,
-      "state": "bearish"
+      "hist": 5.4856,
+      "macd": -115.418,
+      "signal": -120.9036,
+      "state": "bullish"
     },
     "opening_range_15m": null,
-    "rsi14": 40.4,
+    "rsi14": 40.89,
     "timeframe": "1d",
     "vwap_state": "above",
-    "vwap_utc_day": 3651.5727
+    "vwap_utc_day": 3672.5387
   }
 }
