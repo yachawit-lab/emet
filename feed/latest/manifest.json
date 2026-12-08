@@ -1,16 +1,16 @@
 {
   "bytes": {
-    "digest.md": 2614,
-    "indicators.json": 1582,
-    "market.json": 3229,
-    "provenance.json": 2051
+    "digest.md": 2426,
+    "indicators.json": 1579,
+    "market.json": 3224,
+    "provenance.json": 2278
   },
-  "bytes_total": 9476,
+  "bytes_total": 9507,
   "coverage": [
     {
       "field": "quote",
       "instrument": "XAUUSD",
-      "reason": "mt5:XAUUSDm:tick is 186347 min old \u2014 excluded from anchor"
+      "reason": "mt5:XAUUSDm:tick is 186997 min old \u2014 excluded from anchor"
     },
     {
       "field": "quote[2]",
@@ -35,17 +35,7 @@
     {
       "field": "quote",
       "instrument": "NAS100",
-      "reason": "mt5:USTECm:tick is 186350 min old \u2014 excluded from anchor"
-    },
-    {
-      "field": "quote",
-      "instrument": "NAS100",
-      "reason": "cnbc:NDX:quote is 645 min old \u2014 excluded from anchor"
-    },
-    {
-      "field": "price_freshness",
-      "instrument": "NAS100",
-      "reason": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 06:44)"
+      "reason": "mt5:USTECm:tick is 187000 min old \u2014 excluded from anchor"
     },
     {
       "field": "quote[0]",
@@ -55,7 +45,7 @@
     {
       "field": "quote",
       "instrument": "BTCUSD",
-      "reason": "mt5:BTCUSDm:tick is 184239 min old \u2014 excluded from anchor"
+      "reason": "mt5:BTCUSDm:tick is 184889 min old \u2014 excluded from anchor"
     },
     {
       "field": "daily bars[0]",
@@ -79,20 +69,20 @@
     }
   ],
   "desk_grade": {
-    "bundle": "RE_ANCHOR",
+    "bundle": "MAP_ONLY",
     "per_instrument": {
       "BTCUSD": "MAP_ONLY",
-      "NAS100": "RE_ANCHOR",
+      "NAS100": "MAP_ONLY",
       "XAUUSD": "MAP_ONLY"
     }
   },
-  "generated_at": "2026-12-08T06:44:53Z",
+  "generated_at": "2026-12-08T17:35:15Z",
   "instruments": [
     "BTCUSD",
     "NAS100",
     "XAUUSD"
   ],
-  "run_id": "20261208T064453Z",
+  "run_id": "20261208T173515Z",
   "schema_version": 1,
   "warnings": [
     "XAUUSD: primary bar source failed, using fallback yahoo:GC=F:1d"
