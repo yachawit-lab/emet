@@ -4,24 +4,24 @@
   },
   "NAS100": {
     "atr14": 745.8125,
-    "atr14_pct": 2.82,
+    "atr14_pct": 2.819,
     "derived_from": "yahoo:^NDX:1d",
     "ema": {
-      "ema20": 27210.4515,
-      "ema50": 28070.5787,
-      "ema9": 26939.5194,
+      "ema20": 27210.8007,
+      "ema50": 28070.7224,
+      "ema9": 26940.2526,
       "state": "bearish stack (9<20<50)"
     },
     "instrument": "NAS100",
     "intraday_from": "yahoo:^NDX:5m",
     "intraday_window": {
-      "bars": 47,
+      "bars": 66,
       "kind": "us_rth"
     },
     "macd": {
-      "hist": 113.4678,
-      "macd": -436.8116,
-      "signal": -550.2794,
+      "hist": 113.7018,
+      "macd": -436.5192,
+      "signal": -550.221,
       "state": "bullish"
     },
     "opening_range_15m": {
@@ -30,38 +30,38 @@
       "low": 26379.0234,
       "minutes": 15
     },
-    "rsi14": 42.34,
+    "rsi14": 42.36,
     "timeframe": "1d",
-    "vwap_session": 26478.144,
+    "vwap_session": 26465.6083,
     "vwap_state": "below"
   },
   "XAUUSD": {
-    "atr14": 114.7813,
-    "atr14_pct": 3.038,
+    "atr14": 112.0312,
+    "atr14_pct": 2.948,
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "derived_from": "yahoo:GC=F:1d",
     "ema": {
-      "ema20": 3770.9773,
-      "ema50": 3934.2795,
-      "ema9": 3721.3141,
+      "ema20": 3773.0916,
+      "ema50": 3935.1501,
+      "ema9": 3725.7541,
       "state": "bearish stack (9<20<50)"
     },
     "instrument": "XAUUSD",
     "intraday_from": "yahoo:GC=F:5m",
     "intraday_window": {
-      "bars": 219,
+      "bars": 8,
       "kind": "utc_day"
     },
     "macd": {
-      "hist": 25.6935,
-      "macd": -82.2177,
-      "signal": -107.9111,
+      "hist": 27.1102,
+      "macd": -80.4467,
+      "signal": -107.557,
       "state": "bullish"
     },
     "opening_range_15m": null,
-    "rsi14": 47.4,
+    "rsi14": 48.83,
     "timeframe": "1d",
     "vwap_state": "below",
-    "vwap_utc_day": 3796.2722
+    "vwap_utc_day": 3805.3415
   }
 }
