@@ -36,32 +36,32 @@
     "vwap_state": "above"
   },
   "XAUUSD": {
-    "atr14": 107.3964,
-    "atr14_pct": 2.843,
+    "atr14": 107.4035,
+    "atr14_pct": 2.841,
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "derived_from": "yahoo:GC=F:1d",
     "ema": {
-      "ema20": 3772.2493,
-      "ema50": 3928.4147,
-      "ema9": 3733.7713,
+      "ema20": 3772.5351,
+      "ema50": 3928.5323,
+      "ema9": 3734.3713,
       "state": "bearish stack (9<20<50)"
     },
     "instrument": "XAUUSD",
     "intraday_from": "yahoo:GC=F:5m",
     "intraday_window": {
-      "bars": 275,
+      "bars": 4,
       "kind": "utc_day"
     },
     "macd": {
-      "hist": 28.9224,
-      "macd": -71.6465,
-      "signal": -100.5689,
+      "hist": 29.1138,
+      "macd": -71.4072,
+      "signal": -100.521,
       "state": "bullish"
     },
     "opening_range_15m": null,
-    "rsi14": 47.39,
+    "rsi14": 47.58,
     "timeframe": "1d",
-    "vwap_state": "below",
-    "vwap_utc_day": 3801.1857
+    "vwap_state": "above",
+    "vwap_utc_day": 3777.8742
   }
 }
