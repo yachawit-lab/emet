@@ -1,8 +1,8 @@
 {
   "BTCUSD": {
-    "as_of": "2026-12-10T03:59:04Z",
+    "as_of": "2026-12-10T04:40:46Z",
     "instrument": "BTCUSD",
-    "price": 48860.12,
+    "price": 48960.11,
     "price_confidence": "SINGLE",
     "price_sources": [
       "deribit:btc_usd:index"
@@ -75,21 +75,21 @@
     }
   },
   "XAUUSD": {
-    "as_of": "2026-12-10T03:58:37Z",
+    "as_of": "2026-12-10T04:40:37Z",
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "gap": 55.8999,
     "instrument": "XAUUSD",
     "levels": {
       "nearest": {
         "resistance": {
-          "distance": 29.0068,
-          "distance_pct": 0.768,
+          "distance": 20.8266,
+          "distance_pct": 0.55,
           "level": "pivot_P",
           "price": 3807.6667
         },
         "support": {
-          "distance": 44.5265,
-          "distance_pct": 1.178,
+          "distance": 52.7067,
+          "distance_pct": 1.392,
           "level": "pivot_S1",
           "price": 3734.1334
         }
@@ -124,7 +124,7 @@
         3594.8
       ]
     },
-    "price": 3778.6599,
+    "price": 3786.8401,
     "price_confidence": "SINGLE",
     "price_sources": [
       "gold-api:XAU:spot"
