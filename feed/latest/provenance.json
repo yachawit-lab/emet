@@ -7,7 +7,7 @@
     },
     "price": {
       "age_s": -1,
-      "as_of": "2026-12-10T04:40:46Z",
+      "as_of": "2026-12-10T08:50:08Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -17,20 +17,20 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "deribit:btc_usd:index": "cc3c92cf1bef87d35e4fc76098065d1a57f7fd409a26c8e4b56edd95ee26eadc"
+      "deribit:btc_usd:index": "beb4ac9f204f09225e78d999165ed71b3b0046e078c800489e7ba805b8f2372a"
     }
   },
   "NAS100": {
     "market_hours": {
-      "detail": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 04:40)",
+      "detail": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 08:50)",
       "market": "us_equity",
       "open": false
     },
     "price": {
-      "age_s": 27645,
+      "age_s": 42607,
       "as_of": "2026-12-09T21:00:00Z",
       "confidence": "STALE",
-      "note": "age 27645s exceeds intraday TTL",
+      "note": "age 42607s exceeds intraday TTL",
       "sources": [
         "yahoo:^NDX:5m"
       ],
@@ -38,38 +38,25 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "yahoo:^NDX:1d": "0a0e94fedfec945fa68475decdb0c9ba56632888bb5e354062a1c8b8e55f0b22",
-      "yahoo:^NDX:5m": "e062e835e0458245944157bfa7cd64e4ed168e3180e9f3449f04e1d895185f5a"
+      "yahoo:^NDX:1d": "b4b70f407df0dbd4cd9bc484df4bcb60065f886cbc6fe9c3641f189ae048ed93",
+      "yahoo:^NDX:5m": "4750aca1780790b9f91c16a55111d884c04745cef6c8eaf45bd8596fde733fdf"
     }
   },
   "XAUUSD": {
-    "basis_vs_bars": {
-      "anchor": 3786.8401,
-      "bar_close": 3807.5,
-      "bar_source": "yahoo:GC=F:1d",
-      "basis": 20.6599,
-      "basis_bps": 54.6
-    },
     "market_hours": {
       "detail": "spot metals/FX session open",
       "market": "metals_fx",
       "open": true
     },
     "price": {
-      "age_s": 8,
-      "as_of": "2026-12-10T04:40:37Z",
-      "confidence": "SINGLE",
-      "note": "single source \u2014 not corroborated",
-      "sources": [
-        "gold-api:XAU:spot"
-      ],
-      "tier": null,
-      "unit": "price"
+      "confidence": "MISSING",
+      "note": "no source returned a value",
+      "sources": [],
+      "tier": null
     },
     "raw_hashes": {
-      "gold-api:XAU:spot": "37e13f967cb043298e81142738e6488043bbb315b739d9df17dea314f24a0b24",
-      "yahoo:GC=F:1d": "763ff4efd9c057dcf4a007fa5b8800ea1d603f051630af7e64a83b09959ef0b9",
-      "yahoo:GC=F:5m": "aa01fabe4649dda3e3fa23b4de57b04550724e09031457837613cdb38ff4b4a8"
+      "yahoo:GC=F:1d": "96544038d4b2917d9f18caa2910505595efd905a1ba61390f2ab2594a6c0a7d3",
+      "yahoo:GC=F:5m": "564e0d1aa3bca432149cd19093ac4c72c400d29e87a889eb3745b0bd3782c393"
     }
   }
 }
