@@ -32,7 +32,7 @@
     },
     "rsi14": 42.93,
     "timeframe": "1d",
-    "vwap_session": 26272.0366,
+    "vwap_session": 26278.7233,
     "vwap_state": "above"
   },
   "XAUUSD": {
@@ -62,6 +62,6 @@
     "rsi14": 45.75,
     "timeframe": "1d",
     "vwap_state": "above",
-    "vwap_utc_day": 3723.8031
+    "vwap_utc_day": 3723.8065
   }
 }

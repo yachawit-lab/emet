@@ -1,16 +1,16 @@
 {
   "bytes": {
-    "digest.md": 2739,
+    "digest.md": 2663,
     "indicators.json": 1578,
     "market.json": 3232,
-    "provenance.json": 2354
+    "provenance.json": 2033
   },
-  "bytes_total": 9903,
+  "bytes_total": 9506,
   "coverage": [
     {
       "field": "quote",
       "instrument": "XAUUSD",
-      "reason": "mt5:XAUUSDm:tick is 191630 min old \u2014 excluded from anchor"
+      "reason": "mt5:XAUUSDm:tick is 191968 min old \u2014 excluded from anchor"
     },
     {
       "field": "quote[2]",
@@ -25,7 +25,7 @@
     {
       "field": "price_freshness",
       "instrument": "XAUUSD",
-      "reason": "spot metals/FX closed \u2014 closed Friday 21:00 UTC"
+      "reason": "spot metals/FX closed \u2014 weekend"
     },
     {
       "field": "proxy check",
@@ -40,12 +40,17 @@
     {
       "field": "quote",
       "instrument": "NAS100",
-      "reason": "mt5:USTECm:tick is 191633 min old \u2014 excluded from anchor"
+      "reason": "mt5:USTECm:tick is 191971 min old \u2014 excluded from anchor"
+    },
+    {
+      "field": "quote",
+      "instrument": "NAS100",
+      "reason": "cnbc:NDX:quote is 370 min old \u2014 excluded from anchor"
     },
     {
       "field": "price_freshness",
       "instrument": "NAS100",
-      "reason": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 22:47)"
+      "reason": "US equities closed \u2014 weekend"
     },
     {
       "field": "quote[0]",
@@ -55,7 +60,7 @@
     {
       "field": "quote",
       "instrument": "BTCUSD",
-      "reason": "mt5:BTCUSDm:tick is 189522 min old \u2014 excluded from anchor"
+      "reason": "mt5:BTCUSDm:tick is 189860 min old \u2014 excluded from anchor"
     },
     {
       "field": "daily bars[0]",
@@ -86,13 +91,13 @@
       "XAUUSD": "RE_ANCHOR"
     }
   },
-  "generated_at": "2026-12-11T22:47:43Z",
+  "generated_at": "2026-12-12T04:26:11Z",
   "instruments": [
     "BTCUSD",
     "NAS100",
     "XAUUSD"
   ],
-  "run_id": "20261211T224743Z",
+  "run_id": "20261212T042611Z",
   "schema_version": 1,
   "warnings": [
     "XAUUSD: primary bar source failed, using fallback yahoo:GC=F:1d"
