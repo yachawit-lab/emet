@@ -7,7 +7,7 @@
     },
     "price": {
       "age_s": -1,
-      "as_of": "2026-12-12T04:26:13Z",
+      "as_of": "2026-12-12T06:24:56Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -17,7 +17,7 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "deribit:btc_usd:index": "407ab9439899c366e8cdbccb2f7a188aed3cfcd98b9f2b9b82138a231006b7ef"
+      "deribit:btc_usd:index": "56f671620d70a562057d3c6bd76f81a02f7f69312c61ad5f4eddc0e448180d0c"
     }
   },
   "NAS100": {
@@ -27,10 +27,10 @@
       "open": false
     },
     "price": {
-      "age_s": 26771,
+      "age_s": 33894,
       "as_of": "2026-12-11T21:00:00Z",
       "confidence": "STALE",
-      "note": "age 26771s exceeds intraday TTL",
+      "note": "age 33894s exceeds intraday TTL",
       "sources": [
         "yahoo:^NDX:5m"
       ],
@@ -38,17 +38,17 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "yahoo:^NDX:1d": "3bb5d65896154f7589db81fcc687fe65aace337b789a9ef5edc842238cb41d40",
-      "yahoo:^NDX:5m": "f8b3d4c0be1e2c020e517bf616b2ad88111c343b745013c627fcf8900976a473"
+      "yahoo:^NDX:1d": "098648de3efd70540f81c86e89b56eee00a046675f49234ea4fa51d578297ba2",
+      "yahoo:^NDX:5m": "943fce77e2e0508091893ed436ae59ebc7ff0a242e1bac26a8f427820f5f57e2"
     }
   },
   "XAUUSD": {
     "basis_vs_bars": {
       "anchor": 3731.4199,
-      "bar_close": 3753.3999,
+      "bar_close": 3743.7,
       "bar_source": "yahoo:GC=F:1d",
-      "basis": 21.98,
-      "basis_bps": 58.9
+      "basis": 12.2801,
+      "basis_bps": 32.9
     },
     "market_hours": {
       "detail": "spot metals/FX closed \u2014 weekend",
@@ -56,8 +56,8 @@
       "open": false
     },
     "price": {
-      "age_s": 16,
-      "as_of": "2026-12-12T04:25:55Z",
+      "age_s": 28,
+      "as_of": "2026-12-12T06:24:26Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -67,9 +67,9 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "gold-api:XAU:spot": "fd2bbbb9260339f09a2060a0579ad2bd47d356c5558caeb3fa100036c2c9cef4",
-      "yahoo:GC=F:1d": "50a04049b1203769e651a17d581917ed4f38a854550c4ed026a87cc8683c12fe",
-      "yahoo:GC=F:5m": "2102976aa37d4ba2e0c4a2f1795f19bb74498a5747e7e19f8fdee8ef38ee40fe"
+      "gold-api:XAU:spot": "a34041dfb8dd22d26308a2fa36ab05a3dfbec61703f9ed8537f64452d83ca9ee",
+      "yahoo:GC=F:1d": "57e4daaa18e9c2de4fba5e8ebd090b1bde5919022b6345486f82011d71556fda",
+      "yahoo:GC=F:5m": "4fdfbec9e72d4ee9582b992b45aca0c013b3d719ae7e56b63eb64596db6a746d"
     }
   }
 }
