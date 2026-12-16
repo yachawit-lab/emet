@@ -3,13 +3,13 @@
     "instrument": "BTCUSD"
   },
   "NAS100": {
-    "atr14": 698.6931,
-    "atr14_pct": 2.654,
+    "atr14": 699.8244,
+    "atr14_pct": 2.666,
     "derived_from": "yahoo:^NDX:1d",
     "ema": {
-      "ema20": 26711.1368,
-      "ema50": 27624.392,
-      "ema9": 26335.6974,
+      "ema20": 26703.9516,
+      "ema50": 27620.4846,
+      "ema9": 26320.608,
       "state": "bearish stack (9<20<50)"
     },
     "instrument": "NAS100",
@@ -19,10 +19,10 @@
       "kind": "us_rth"
     },
     "macd": {
-      "hist": 2.7451,
-      "macd": -484.6349,
-      "signal": -487.3799,
-      "state": "bullish"
+      "hist": -2.0645,
+      "macd": -490.6647,
+      "signal": -488.6002,
+      "state": "bearish"
     },
     "opening_range_15m": {
       "bars": 3,
@@ -30,38 +30,38 @@
       "low": 26015.834,
       "minutes": 15
     },
-    "rsi14": 44.77,
+    "rsi14": 44.12,
     "timeframe": "1d",
     "vwap_session": 26044.0264,
     "vwap_state": "above"
   },
   "XAUUSD": {
     "atr14": 110.2742,
-    "atr14_pct": 3.01,
+    "atr14_pct": 2.999,
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "derived_from": "yahoo:GC=F:1d",
     "ema": {
-      "ema20": 3751.4609,
-      "ema50": 3883.9222,
-      "ema9": 3722.1175,
+      "ema20": 3752.8514,
+      "ema50": 3884.4948,
+      "ema9": 3725.0376,
       "state": "bearish stack (9<20<50)"
     },
     "instrument": "XAUUSD",
     "intraday_from": "yahoo:GC=F:5m",
     "intraday_window": {
-      "bars": 244,
+      "bars": 259,
       "kind": "utc_day"
     },
     "macd": {
-      "hist": 13.6597,
-      "macd": -51.2275,
-      "signal": -64.8872,
+      "hist": 14.5915,
+      "macd": -50.0628,
+      "signal": -64.6543,
       "state": "bullish"
     },
     "opening_range_15m": null,
-    "rsi14": 40.6,
+    "rsi14": 41.49,
     "timeframe": "1d",
-    "vwap_state": "below",
-    "vwap_utc_day": 3670.3982
+    "vwap_state": "above",
+    "vwap_utc_day": 3670.4858
   }
 }
