@@ -1,8 +1,8 @@
 {
   "BTCUSD": {
-    "as_of": "2026-12-16T01:51:11Z",
+    "as_of": "2026-12-16T05:10:06Z",
     "instrument": "BTCUSD",
-    "price": 44475.88,
+    "price": 45074.56,
     "price_confidence": "SINGLE",
     "price_sources": [
       "deribit:btc_usd:index"
@@ -10,38 +10,38 @@
   },
   "NAS100": {
     "as_of": "2026-12-15T21:00:00Z",
-    "gap": 245.1934,
+    "gap": 36.1406,
     "instrument": "NAS100",
     "levels": {
       "nearest": {
         "resistance": {
           "distance": 218.1621,
           "distance_pct": 0.848,
-          "level": "swing_low_3",
+          "level": "low_5d",
           "price": 25946.6406
         },
         "support": {
-          "distance": 2.6191,
-          "distance_pct": 0.01,
-          "level": "low_5d",
-          "price": 25725.8594
+          "distance": 26.1614,
+          "distance_pct": 0.102,
+          "level": "pivot_S2",
+          "price": 25702.3171
         }
       },
       "pivots": {
-        "P": 26199.987,
-        "R1": 26452.3646,
-        "R2": 26953.0983,
-        "R3": 27205.4759,
-        "S1": 25699.2533,
-        "S2": 25446.8757,
-        "S3": 24946.1419
+        "P": 26252.0964,
+        "R1": 26557.3626,
+        "R2": 26801.8757,
+        "R3": 27107.1419,
+        "S1": 26007.5833,
+        "S2": 25702.3171,
+        "S3": 25457.804
       },
       "rolling": {
         "high_20d": 27749.3496,
         "high_5d": 26995.0,
         "high_60d": 31361.3691,
         "low_20d": 24910.4805,
-        "low_5d": 25725.8594,
+        "low_5d": 25946.6406,
         "low_60d": 24910.4805
       },
       "swing_highs": [
@@ -63,50 +63,50 @@
       "yahoo:^NDX:5m"
     ],
     "prior_session": {
-      "close": 25951.6309,
-      "high": 26700.7207,
-      "low": 25947.6094
+      "close": 26312.8496,
+      "high": 26496.6094,
+      "low": 25946.8301
     },
     "session": {
-      "high": 26245.0195,
-      "low": 25725.8594,
-      "open": 26196.8242,
+      "high": 26700.7207,
+      "low": 25947.6094,
+      "open": 26348.9902,
       "source": "yahoo:^NDX:1d"
     }
   },
   "XAUUSD": {
-    "as_of": "2026-12-16T01:51:04Z",
+    "as_of": "2026-12-16T05:09:34Z",
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
-    "gap": 35.3999,
+    "gap": -13.1001,
     "instrument": "XAUUSD",
     "levels": {
       "nearest": {
         "resistance": {
-          "distance": 27.4367,
-          "distance_pct": 0.745,
-          "level": "pivot_P",
-          "price": 3711.9667
+          "distance": 2.6535,
+          "distance_pct": 0.072,
+          "level": "pivot_S1",
+          "price": 3691.5334
         },
         "support": {
-          "distance": 22.23,
-          "distance_pct": 0.603,
+          "distance": 26.5799,
+          "distance_pct": 0.721,
           "level": "low_5d",
           "price": 3662.3
         }
       },
       "pivots": {
-        "P": 3711.9667,
-        "R1": 3748.1334,
-        "R2": 3806.6667,
-        "R3": 3842.8333,
-        "S1": 3653.4334,
-        "S2": 3617.2668,
-        "S3": 3558.7335
+        "P": 3719.8667,
+        "R1": 3766.4333,
+        "R2": 3794.7666,
+        "R3": 3841.3333,
+        "S1": 3691.5334,
+        "S2": 3644.9668,
+        "S3": 3616.6335
       },
       "rolling": {
-        "high_20d": 3894.0,
-        "high_5d": 3881.2,
-        "high_60d": 4414.1001,
+        "high_20d": 3881.2,
+        "high_5d": 3867.1001,
+        "high_60d": 4407.5,
         "low_20d": 3425.2,
         "low_5d": 3662.3,
         "low_60d": 3425.2
@@ -124,19 +124,19 @@
         3662.3
       ]
     },
-    "price": 3684.53,
+    "price": 3688.8799,
     "price_confidence": "SINGLE",
     "price_sources": [
       "gold-api:XAU:spot"
     ],
     "prior_session": {
-      "close": 3689.6001,
-      "high": 3770.5,
-      "low": 3675.8
+      "close": 3738.1001,
+      "high": 3748.2,
+      "low": 3673.3
     },
     "session": {
       "high": 3727.2,
-      "low": 3705.0,
+      "low": 3691.6001,
       "open": 3725.0,
       "source": "yahoo:GC=F:1d"
     }

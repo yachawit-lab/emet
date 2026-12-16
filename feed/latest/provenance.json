@@ -6,8 +6,8 @@
       "open": true
     },
     "price": {
-      "age_s": -1,
-      "as_of": "2026-12-16T01:51:11Z",
+      "age_s": -2,
+      "as_of": "2026-12-16T05:10:06Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -17,20 +17,20 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "deribit:btc_usd:index": "9983fef20552577eecffe208d31cc9fad533ec267bfa2d9d701a5db7ef6469ce"
+      "deribit:btc_usd:index": "cb178215d47a47f7d7ce40d7f162619fd74dfb3d19c89c4022ddc5c9de6bfa22"
     }
   },
   "NAS100": {
     "market_hours": {
-      "detail": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 01:51)",
+      "detail": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 05:10)",
       "market": "us_equity",
       "open": false
     },
     "price": {
-      "age_s": 17470,
+      "age_s": 29403,
       "as_of": "2026-12-15T21:00:00Z",
       "confidence": "STALE",
-      "note": "age 17470s exceeds intraday TTL",
+      "note": "age 29403s exceeds intraday TTL",
       "sources": [
         "yahoo:^NDX:5m"
       ],
@@ -38,17 +38,17 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "yahoo:^NDX:1d": "69c7607bf60c5dabbd877b89d1f599505fd17b7f56dae88fec434e4175eae3e4",
-      "yahoo:^NDX:5m": "1cda35a3c09d365bb02f30a5372ebe12c1bae23b0f7f08ca19ec6e8371707394"
+      "yahoo:^NDX:1d": "7bd141bc4c863935d00c6742f16ea67a787849f29c40cdca36ed7f481d9482f3",
+      "yahoo:^NDX:5m": "9cc8d96ef0e3521bc7ff41f9e6dd794ed4f6f5e435562a10f15b26b501db6d7f"
     }
   },
   "XAUUSD": {
     "basis_vs_bars": {
-      "anchor": 3684.53,
-      "bar_close": 3707.2,
+      "anchor": 3688.8799,
+      "bar_close": 3710.2,
       "bar_source": "yahoo:GC=F:1d",
-      "basis": 22.67,
-      "basis_bps": 61.5
+      "basis": 21.3201,
+      "basis_bps": 57.8
     },
     "market_hours": {
       "detail": "spot metals/FX session open",
@@ -56,8 +56,8 @@
       "open": true
     },
     "price": {
-      "age_s": 6,
-      "as_of": "2026-12-16T01:51:04Z",
+      "age_s": 29,
+      "as_of": "2026-12-16T05:09:34Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -67,9 +67,9 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "gold-api:XAU:spot": "4952d44bbe9425a27cb156ad96cc068e407c2f838e0abe9072b3c810390b6bde",
-      "yahoo:GC=F:1d": "80e74508b325df98e63756cf97e5f8fee43a37ac3b0374a6851b22f3fd91ee54",
-      "yahoo:GC=F:5m": "a759d7c8080292484535298820e7bdb42169ad09ad73784815a3f97e54963348"
+      "gold-api:XAU:spot": "0131d573e4d8f026ea91e089739ad4668d8d1d88cdfde761e222118894dc665a",
+      "yahoo:GC=F:1d": "c1b82d1a93812b0a4e3741012bc0e19076684854cecf21e75175c7d715ddcc9b",
+      "yahoo:GC=F:5m": "002f0877affa526fa65554af0a354fa80e77dc1f1c7fedcf4a21882b535f5000"
     }
   }
 }
