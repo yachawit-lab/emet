@@ -6,8 +6,8 @@
       "open": true
     },
     "price": {
-      "age_s": -1,
-      "as_of": "2026-12-18T16:53:08Z",
+      "age_s": -3,
+      "as_of": "2026-12-18T18:00:09Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -17,16 +17,16 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "deribit:btc_usd:index": "181b473489f7211387fc1cd187c61222302ac948b0df29e9b4c0d2f5985d284e"
+      "deribit:btc_usd:index": "81bc64e7c5376178ae02c550e3d3fa9eb0ea9b2ed70fe5e0823920d590e6da64"
     }
   },
   "NAS100": {
     "basis_vs_bars": {
-      "anchor": 27755.799,
-      "bar_close": 27756.9199,
+      "anchor": 27711.636,
+      "bar_close": 27714.4043,
       "bar_source": "yahoo:^NDX:1d",
-      "basis": 1.1209,
-      "basis_bps": 0.4
+      "basis": 2.7683,
+      "basis_bps": 1.0
     },
     "market_hours": {
       "detail": "US cash session open",
@@ -34,8 +34,8 @@
       "open": true
     },
     "price": {
-      "age_s": 0,
-      "as_of": "2026-12-18T16:53:07Z",
+      "age_s": -2,
+      "as_of": "2026-12-18T18:00:08Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -45,18 +45,18 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "cnbc:NDX:quote": "2a8f6dfaa4e09bbcf7be99a36496a4351acbb34f45bfa3729788d488d9d01c9b",
-      "yahoo:^NDX:1d": "d2863e4e01aefb191247e7fdef0786c7045282bf421fd27c59e66152d3816a5a",
-      "yahoo:^NDX:5m": "17739e3d1df6b056b58beab34095f421b0e7aa12399edb88d6c9028af0b8d58b"
+      "cnbc:NDX:quote": "339b778fef735aaa1c76e7b3713b2e5be0b8931dd320d8c372be38a7a6b66fbf",
+      "yahoo:^NDX:1d": "0e37b63b359f98c055d623419aa762bf695ea8ab5ffcaeb9b98471eca5ff3ee9",
+      "yahoo:^NDX:5m": "4b2cf70721a459d3fe849dd860fe9fb25e9d70611469dd240f53eb654f2479d4"
     }
   },
   "XAUUSD": {
     "basis_vs_bars": {
-      "anchor": 3651.1001,
-      "bar_close": 3663.8999,
+      "anchor": 3654.7,
+      "bar_close": 3672.3999,
       "bar_source": "yahoo:GC=F:1d",
-      "basis": 12.7998,
-      "basis_bps": 35.1
+      "basis": 17.6999,
+      "basis_bps": 48.4
     },
     "market_hours": {
       "detail": "spot metals/FX session open",
@@ -64,8 +64,8 @@
       "open": true
     },
     "price": {
-      "age_s": 28,
-      "as_of": "2026-12-18T16:52:39Z",
+      "age_s": 25,
+      "as_of": "2026-12-18T17:59:40Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -75,9 +75,9 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "gold-api:XAU:spot": "a7d2101d22128a7d6e4d10eb33ca5e85188c4d07a2cb0a1cd8fe08d951576b7b",
-      "yahoo:GC=F:1d": "55e360e5f81b54b787b7b4d69cc0dddb0e04fe1131ac18654ac56667bdd1cec4",
-      "yahoo:GC=F:5m": "266c020b43c7148f833bb7c1776110457e1368ba6513b4ddab0602ae9e9a8a13"
+      "gold-api:XAU:spot": "d21049021270a5a7d851bd87a922c97f04a152eae106a84d2aa46100db20313e",
+      "yahoo:GC=F:1d": "444218b843719f9ff30368a48a49f8faef3de7f5df202b6f640285cc753625fd",
+      "yahoo:GC=F:5m": "d5746fc6e4c3895cd2f82b32aa9d8e0fc946344ae2cb0be53ec327b48370794c"
     }
   }
 }
