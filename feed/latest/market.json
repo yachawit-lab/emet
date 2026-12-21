@@ -1,46 +1,46 @@
 {
   "BTCUSD": {
-    "as_of": "2026-12-21T14:05:34Z",
+    "as_of": "2026-12-21T20:23:25Z",
     "instrument": "BTCUSD",
-    "price": 45220.74,
+    "price": 44760.03,
     "price_confidence": "SINGLE",
     "price_sources": [
       "deribit:btc_usd:index"
     ]
   },
   "NAS100": {
-    "as_of": "2026-12-18T21:00:00Z",
-    "gap": -69.9199,
+    "as_of": "2026-12-21T20:23:24Z",
+    "gap": 89.4102,
     "instrument": "NAS100",
     "levels": {
       "nearest": {
         "resistance": {
-          "distance": 12.0274,
-          "distance_pct": 0.043,
-          "level": "high_5d",
-          "price": 27838.7891
+          "distance": 173.1118,
+          "distance_pct": 0.621,
+          "level": "pivot_R1",
+          "price": 28028.5228
         },
         "support": {
-          "distance": 77.4121,
-          "distance_pct": 0.278,
+          "distance": 106.0614,
+          "distance_pct": 0.381,
           "level": "swing_high_1",
           "price": 27749.3496
         }
       },
       "pivots": {
-        "P": 27177.7428,
-        "R1": 27639.8255,
-        "R2": 27873.362,
-        "R3": 28335.4447,
-        "S1": 26944.2064,
-        "S2": 26482.1237,
-        "S3": 26248.5872
+        "P": 27637.026,
+        "R1": 28028.5228,
+        "R2": 28230.2858,
+        "R3": 28621.7826,
+        "S1": 27435.263,
+        "S2": 27043.7663,
+        "S3": 26842.0033
       },
       "rolling": {
-        "high_20d": 27838.7891,
-        "high_5d": 27838.7891,
+        "high_20d": 28038.5957,
+        "high_5d": 28038.5957,
         "high_60d": 31361.3691,
-        "low_20d": 24910.4805,
+        "low_20d": 24970.6602,
         "low_5d": 25725.8594,
         "low_60d": 24910.4805
       },
@@ -57,39 +57,39 @@
         25725.8594
       ]
     },
-    "price": 27826.7617,
+    "price": 27855.411,
     "price_confidence": "STALE",
     "price_sources": [
-      "yahoo:^NDX:5m"
+      "cnbc:NDX:quote"
     ],
     "prior_session": {
-      "close": 27406.2891,
-      "high": 27411.2793,
-      "low": 26715.6602
+      "close": 27826.7598,
+      "high": 27838.7891,
+      "low": 27245.5293
     },
     "session": {
-      "high": 27838.7891,
-      "low": 27245.5293,
-      "open": 27336.3691,
+      "high": 28038.5957,
+      "low": 27682.3125,
+      "open": 27916.1699,
       "source": "yahoo:^NDX:1d"
     }
   },
   "XAUUSD": {
-    "as_of": "2026-12-21T14:05:04Z",
+    "as_of": "2026-12-21T20:23:05Z",
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "gap": 0.0,
     "instrument": "XAUUSD",
     "levels": {
       "nearest": {
         "resistance": {
-          "distance": 5.6399,
-          "distance_pct": 0.155,
+          "distance": 15.2102,
+          "distance_pct": 0.421,
           "level": "low_5d",
-          "price": 3632.7
+          "price": 3629.1001
         },
         "support": {
-          "distance": 30.0269,
-          "distance_pct": 0.828,
+          "distance": 16.8567,
+          "distance_pct": 0.466,
           "level": "pivot_S2",
           "price": 3597.0332
         }
@@ -108,7 +108,7 @@
         "high_5d": 3748.2,
         "high_60d": 4315.6001,
         "low_20d": 3425.2,
-        "low_5d": 3632.7,
+        "low_5d": 3629.1001,
         "low_60d": 3425.2
       },
       "swing_highs": [
@@ -124,7 +124,7 @@
         3632.7
       ]
     },
-    "price": 3627.0601,
+    "price": 3613.8899,
     "price_confidence": "SINGLE",
     "price_sources": [
       "gold-api:XAU:spot"
@@ -136,7 +136,7 @@
     },
     "session": {
       "high": 3708.0,
-      "low": 3641.6001,
+      "low": 3629.1001,
       "open": 3677.8999,
       "source": "yahoo:GC=F:1d"
     }
