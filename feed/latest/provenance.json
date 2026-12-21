@@ -1,34 +1,23 @@
 {
   "BTCUSD": {
-    "basis_vs_bars": {
-      "anchor": 44846.48,
-      "bar_close": 44846.49,
-      "bar_source": "binance:BTCUSDT:1d",
-      "basis": 0.01,
-      "basis_bps": 0.0
-    },
     "market_hours": {
       "detail": "crypto trades continuously",
       "market": "crypto",
       "open": true
     },
     "price": {
-      "age_s": -2,
-      "as_of": "2026-12-21T21:33:06Z",
-      "confidence": "VERIFIED",
-      "note": "2 sources agree within 10.7 bps",
+      "age_s": -1,
+      "as_of": "2026-12-21T21:51:44Z",
+      "confidence": "SINGLE",
+      "note": "single source \u2014 not corroborated",
       "sources": [
-        "binance:BTCUSDT:ticker",
         "deribit:btc_usd:index"
       ],
       "tier": null,
       "unit": "price"
     },
     "raw_hashes": {
-      "binance:BTCUSDT:1d": "60b01becab322dd2008c2e568225171d1d93b718243d852cd69bade2cf919d4b",
-      "binance:BTCUSDT:5m": "97c21831e6b3fbe0f00e746aa7b3c34487d31bd9cc5890b334c4e2421d67a0fe",
-      "binance:BTCUSDT:ticker": "199ff09d173bea33610363e0c26ffd1132da0c03208cc8f2a7776f3917022da7",
-      "deribit:btc_usd:index": "151f64f4fc6446c9b7c26b004b972991b0831abca73f4a79a909f9e652db1a80"
+      "deribit:btc_usd:index": "ac3ef67170f19ababd78770e1da9ce51449805650369f2af21da3b80585c2bc6"
     }
   },
   "NAS100": {
@@ -40,13 +29,13 @@
       "basis_bps": 0.0
     },
     "market_hours": {
-      "detail": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 21:33)",
+      "detail": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 21:51)",
       "market": "us_equity",
       "open": false
     },
     "price": {
-      "age_s": 0,
-      "as_of": "2026-12-21T21:33:05Z",
+      "age_s": 2,
+      "as_of": "2026-12-21T21:51:41Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -56,18 +45,18 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "cnbc:NDX:quote": "64a2b10a99075db9396dea03977641890ad72234fa71de89df81052a72103a97",
-      "yahoo:^NDX:1d": "d3fc6c4a265d16570e32f9bbf0aa0acdcc606a229657473d57c7fb5d4f9a707d",
-      "yahoo:^NDX:5m": "b321e92e5387c65eea8cf1b71b7f579dcb20282283454781eeb89420a70916dd"
+      "cnbc:NDX:quote": "6eddb057b65b21ce357d70b5f4f7d22d2ff1d86ae12c43e73b3e376d8256e9c0",
+      "yahoo:^NDX:1d": "08c463444e91a3443fdcc5fb5ef27f0a66917f1044c5e3d553184d944a8c50e4",
+      "yahoo:^NDX:5m": "c927472e0fe24faaff3930a349b91eb92877dbc0b1a9e0315a97b6b32a43840a"
     }
   },
   "XAUUSD": {
     "basis_vs_bars": {
-      "anchor": 3618.1799,
-      "bar_close": 3636.5,
+      "anchor": 3617.6399,
+      "bar_close": 3634.1001,
       "bar_source": "yahoo:GC=F:1d",
-      "basis": 18.3201,
-      "basis_bps": 50.6
+      "basis": 16.4602,
+      "basis_bps": 45.5
     },
     "market_hours": {
       "detail": "spot metals/FX session open",
@@ -75,8 +64,8 @@
       "open": true
     },
     "price": {
-      "age_s": 29,
-      "as_of": "2026-12-21T21:32:35Z",
+      "age_s": 8,
+      "as_of": "2026-12-21T21:51:35Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -85,19 +74,10 @@
       "tier": null,
       "unit": "price"
     },
-    "proxy_check": {
-      "alarm_bps": 75.0,
-      "anchor": 3618.1799,
-      "label": "XAUT (tokenized gold)",
-      "proxy_price": 3605.1,
-      "source": "binance:XAUTUSDT:ticker",
-      "spread_bps": -36.2,
-      "status": "ok"
-    },
     "raw_hashes": {
-      "gold-api:XAU:spot": "c08a7f9fb75ce21e7ae3f532a6f4c87eb8eb1d47823efb4dc01d0140568334b2",
-      "yahoo:GC=F:1d": "8c3234d9f53529c610fca6391370001009b8878460ff3e9e40d4c09a88a39b4c",
-      "yahoo:GC=F:5m": "854103671e1acac8324c99d5bec7bc6a2ff5f518a36a494f6c86dd97b9253012"
+      "gold-api:XAU:spot": "bc6483bce0f0f4fd2867b8e0e842b50183ceb80c4ace4149be7de70cd703c5ea",
+      "yahoo:GC=F:1d": "bc94fffc3e58c19e8c794770fff7eb10d1c58ada606e1232935c0667d6054cd6",
+      "yahoo:GC=F:5m": "81849dcf31556cf8f5d36b1ce195a17a55cbf366483f3d2b00d01ee6cc8ae4be"
     }
   }
 }
