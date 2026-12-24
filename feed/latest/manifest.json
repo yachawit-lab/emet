@@ -1,16 +1,16 @@
 {
   "bytes": {
-    "digest.md": 2432,
-    "indicators.json": 1577,
+    "digest.md": 2428,
+    "indicators.json": 1576,
     "market.json": 3230,
-    "provenance.json": 2276
+    "provenance.json": 2274
   },
-  "bytes_total": 9515,
+  "bytes_total": 9508,
   "coverage": [
     {
       "field": "quote",
       "instrument": "XAUUSD",
-      "reason": "mt5:XAUUSDm:tick is 210055 min old \u2014 excluded from anchor"
+      "reason": "mt5:XAUUSDm:tick is 210149 min old \u2014 excluded from anchor"
     },
     {
       "field": "quote[2]",
@@ -35,7 +35,7 @@
     {
       "field": "quote",
       "instrument": "NAS100",
-      "reason": "mt5:USTECm:tick is 210058 min old \u2014 excluded from anchor"
+      "reason": "mt5:USTECm:tick is 210152 min old \u2014 excluded from anchor"
     },
     {
       "field": "quote[0]",
@@ -45,7 +45,7 @@
     {
       "field": "quote",
       "instrument": "BTCUSD",
-      "reason": "mt5:BTCUSDm:tick is 207947 min old \u2014 excluded from anchor"
+      "reason": "mt5:BTCUSDm:tick is 208041 min old \u2014 excluded from anchor"
     },
     {
       "field": "daily bars[0]",
@@ -76,13 +76,13 @@
       "XAUUSD": "MAP_ONLY"
     }
   },
-  "generated_at": "2026-12-24T17:53:04Z",
+  "generated_at": "2026-12-24T19:26:52Z",
   "instruments": [
     "BTCUSD",
     "NAS100",
     "XAUUSD"
   ],
-  "run_id": "20261224T175304Z",
+  "run_id": "20261224T192652Z",
   "schema_version": 1,
   "warnings": [
     "XAUUSD: primary bar source failed, using fallback yahoo:GC=F:1d"

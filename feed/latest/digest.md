@@ -1,44 +1,44 @@
-# Feed digest — 2026-12-24T17:53:04Z
+# Feed digest — 2026-12-24T19:26:52Z
 
-**Desk grade: MAP_ONLY** (schema v1, run `20261224T175304Z`)
+**Desk grade: MAP_ONLY** (schema v1, run `20261224T192652Z`)
 
 > Feed is corroboration. The live broker print remains primary truth (playbook §2b).
 
 ## XAUUSD — MAP_ONLY
-- price: **3629.96** (SINGLE) as-of 2026-12-24T17:52:41Z
+- price: **3636.99** (SINGLE) as-of 2026-12-24T19:26:41Z
 - session: O 3641.6001 H 3677.6001 L 3621.3999 · gap +23.0
 - prior: H 3642.2 L 3581.6001 C 3618.6001
-- basis: bars (`yahoo:GC=F:1d`) run +18.1401 (+50.0 bps) vs anchor
-- ATR14: 97.0485 pts (2.66%) · RSI14: 43.02
+- basis: bars (`yahoo:GC=F:1d`) run +9.71 (+26.7 bps) vs anchor
+- ATR14: 97.0488 pts (2.661%) · RSI14: 42.9
 - EMA: bearish stack (9<20<50)
-- MACD: bullish (hist 1.522)
-- VWAP (UTC day): 3645.9472 — price above
+- MACD: bullish (hist 1.4328)
+- VWAP (UTC day): 3645.8822 — price above
 - ⚠ FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not — do not read them as spot levels
 
 ## NAS100 — MAP_ONLY
-- price: **28009.568** (SINGLE) as-of 2026-12-24T17:53:05Z
+- price: **28003.512** (SINGLE) as-of 2026-12-24T19:15:59Z
 - session: O 27945.748 H 28118.4531 L 27938.3379 · gap +80.709
 - prior: H 27879.9102 L 27413.8203 C 27865.0391
-- basis: bars (`yahoo:^NDX:1d`) run +0.0004 (+0.0 bps) vs anchor
-- ATR14: 644.0631 pts (2.299%) · RSI14: 56.79
+- basis: bars (`yahoo:^NDX:1d`) run -0.0003 (-0.0 bps) vs anchor
+- ATR14: 644.0591 pts (2.3%) · RSI14: 56.75
 - EMA: mixed / no clean stack
-- MACD: bullish (hist 246.0852)
-- VWAP (session): 28058.3629 — price below
+- MACD: bullish (hist 245.7024)
+- VWAP (session): 28044.9783 — price below
 - OR15: 27938.3379–28067.2832
 
 ## BTCUSD — MAP_ONLY
-- price: **49668.35** (SINGLE) as-of 2026-12-24T17:53:06Z
+- price: **48434.18** (SINGLE) as-of 2026-12-24T19:26:54Z
 
 ## Data gaps
 
-- `XAUUSD` **quote** — mt5:XAUUSDm:tick is 210055 min old — excluded from anchor
+- `XAUUSD` **quote** — mt5:XAUUSDm:tick is 210149 min old — excluded from anchor
 - `XAUUSD` **quote[2]** — twelvedata: TWELVEDATA_API_KEY not set
 - `XAUUSD` **daily bars[0]** — twelvedata: TWELVEDATA_API_KEY not set
 - `XAUUSD` **proxy check** — https://api.binance.com/api/v3/ticker/price?symbol=XAUTUSDT -> HTTP 451
 - `XAUUSD` **opening_range_15m** — no session open to anchor to (utc_day)
-- `NAS100` **quote** — mt5:USTECm:tick is 210058 min old — excluded from anchor
+- `NAS100` **quote** — mt5:USTECm:tick is 210152 min old — excluded from anchor
 - `BTCUSD` **quote[0]** — https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT -> HTTP 451
-- `BTCUSD` **quote** — mt5:BTCUSDm:tick is 207947 min old — excluded from anchor
+- `BTCUSD` **quote** — mt5:BTCUSDm:tick is 208041 min old — excluded from anchor
 - `BTCUSD` **daily bars[0]** — https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=200 -> HTTP 451
 - `BTCUSD` **intraday bars** — https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=5m&limit=288 -> HTTP 451
 - `BTCUSD` **session** — no daily bars — levels and indicators unavailable
