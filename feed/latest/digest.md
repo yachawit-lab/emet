@@ -1,18 +1,18 @@
-# Feed digest — 2026-12-24T19:26:52Z
+# Feed digest — 2026-12-24T19:41:22Z
 
-**Desk grade: MAP_ONLY** (schema v1, run `20261224T192652Z`)
+**Desk grade: MAP_ONLY** (schema v1, run `20261224T194122Z`)
 
 > Feed is corroboration. The live broker print remains primary truth (playbook §2b).
 
 ## XAUUSD — MAP_ONLY
-- price: **3636.99** (SINGLE) as-of 2026-12-24T19:26:41Z
+- price: **3636.99** (SINGLE) as-of 2026-12-24T19:41:10Z
 - session: O 3641.6001 H 3677.6001 L 3621.3999 · gap +23.0
 - prior: H 3642.2 L 3581.6001 C 3618.6001
 - basis: bars (`yahoo:GC=F:1d`) run +9.71 (+26.7 bps) vs anchor
 - ATR14: 97.0488 pts (2.661%) · RSI14: 42.9
 - EMA: bearish stack (9<20<50)
 - MACD: bullish (hist 1.4328)
-- VWAP (UTC day): 3645.8822 — price above
+- VWAP (UTC day): 3645.8813 — price above
 - ⚠ FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not — do not read them as spot levels
 
 ## NAS100 — MAP_ONLY
@@ -27,18 +27,18 @@
 - OR15: 27938.3379–28067.2832
 
 ## BTCUSD — MAP_ONLY
-- price: **48434.18** (SINGLE) as-of 2026-12-24T19:26:54Z
+- price: **48335.01** (SINGLE) as-of 2026-12-24T19:41:24Z
 
 ## Data gaps
 
-- `XAUUSD` **quote** — mt5:XAUUSDm:tick is 210149 min old — excluded from anchor
+- `XAUUSD` **quote** — mt5:XAUUSDm:tick is 210163 min old — excluded from anchor
 - `XAUUSD` **quote[2]** — twelvedata: TWELVEDATA_API_KEY not set
 - `XAUUSD` **daily bars[0]** — twelvedata: TWELVEDATA_API_KEY not set
 - `XAUUSD` **proxy check** — https://api.binance.com/api/v3/ticker/price?symbol=XAUTUSDT -> HTTP 451
 - `XAUUSD` **opening_range_15m** — no session open to anchor to (utc_day)
-- `NAS100` **quote** — mt5:USTECm:tick is 210152 min old — excluded from anchor
+- `NAS100` **quote** — mt5:USTECm:tick is 210166 min old — excluded from anchor
 - `BTCUSD` **quote[0]** — https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT -> HTTP 451
-- `BTCUSD` **quote** — mt5:BTCUSDm:tick is 208041 min old — excluded from anchor
+- `BTCUSD` **quote** — mt5:BTCUSDm:tick is 208055 min old — excluded from anchor
 - `BTCUSD` **daily bars[0]** — https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=200 -> HTTP 451
 - `BTCUSD` **intraday bars** — https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=5m&limit=288 -> HTTP 451
 - `BTCUSD` **session** — no daily bars — levels and indicators unavailable

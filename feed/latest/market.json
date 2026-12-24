@@ -1,8 +1,8 @@
 {
   "BTCUSD": {
-    "as_of": "2026-12-24T19:26:54Z",
+    "as_of": "2026-12-24T19:41:24Z",
     "instrument": "BTCUSD",
-    "price": 48434.18,
+    "price": 48335.01,
     "price_confidence": "SINGLE",
     "price_sources": [
       "deribit:btc_usd:index"
@@ -75,7 +75,7 @@
     }
   },
   "XAUUSD": {
-    "as_of": "2026-12-24T19:26:41Z",
+    "as_of": "2026-12-24T19:41:10Z",
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "gap": 23.0,
     "instrument": "XAUUSD",
