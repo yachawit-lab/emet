@@ -6,8 +6,8 @@
       "open": true
     },
     "price": {
-      "age_s": -1,
-      "as_of": "2026-12-25T12:58:52Z",
+      "age_s": -3,
+      "as_of": "2026-12-25T17:54:08Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -17,20 +17,20 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "deribit:btc_usd:index": "34aa4a6a0f7f8dcd6b7db82e2f88676cd161593000fcc6a1e20cbf8bc937fef2"
+      "deribit:btc_usd:index": "da9e95f3a74d504747420e2d420668dfc25270091014c5ecd4f6745c897975db"
     }
   },
   "NAS100": {
     "market_hours": {
-      "detail": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 12:58)",
+      "detail": "US cash session open",
       "market": "us_equity",
-      "open": false
+      "open": true
     },
     "price": {
-      "age_s": 68331,
+      "age_s": 86044,
       "as_of": "2026-12-24T18:00:00Z",
       "confidence": "STALE",
-      "note": "age 68331s exceeds intraday TTL",
+      "note": "age 86044s exceeds intraday TTL",
       "sources": [
         "yahoo:^NDX:5m"
       ],
@@ -38,8 +38,8 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "yahoo:^NDX:1d": "1b3a07a505a7c39348a2c491311ece9416ec22fee7f03895e6f576592efb7a0d",
-      "yahoo:^NDX:5m": "c1eb5ab3f499a10156ec6d4e7185a0deb1effa2edf2f8312cef82314c1469d29"
+      "yahoo:^NDX:1d": "84943b33f77ac93f0f5593119bcc622fd0bf7a514bdfc36d70e798ba03c43d52",
+      "yahoo:^NDX:5m": "910effba9cfa9dbccb103c7a6b21c5dff94a239b8e8a2c85198894e8417a7539"
     }
   },
   "XAUUSD": {
@@ -56,8 +56,8 @@
       "open": true
     },
     "price": {
-      "age_s": 9,
-      "as_of": "2026-12-25T12:58:42Z",
+      "age_s": 22,
+      "as_of": "2026-12-25T17:53:42Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -67,9 +67,9 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "gold-api:XAU:spot": "8f8cb9fe560cf8c8f92fb3a711ef2472504f6ef74c399e9c8dd7a74586242427",
-      "yahoo:GC=F:1d": "d999a353940c9f107cf68df4dcb92ef3700b4ec26ac79fad1197f8eb96f81264",
-      "yahoo:GC=F:5m": "a032f0998dada2b7a92f3003ed14f169fc1a8143ea4dbfe886339e81364d95a9"
+      "gold-api:XAU:spot": "34cad560beff5d408ced13686ef28672d59b38a7c8f99da97cb59a5fe50e07ec",
+      "yahoo:GC=F:1d": "72760e65b5d9ae95db578fb639eebe8269922cea35149849f65eeb37acf13959",
+      "yahoo:GC=F:5m": "39abc98494958094de4e43533f3a837b8526fe91eb8d6f2b5ad25cb25471aecb"
     }
   }
 }
