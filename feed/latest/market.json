@@ -1,27 +1,27 @@
 {
   "BTCUSD": {
-    "as_of": "2026-12-24T19:41:24Z",
+    "as_of": "2026-12-25T00:15:18Z",
     "instrument": "BTCUSD",
-    "price": 48335.01,
+    "price": 49120.98,
     "price_confidence": "SINGLE",
     "price_sources": [
       "deribit:btc_usd:index"
     ]
   },
   "NAS100": {
-    "as_of": "2026-12-24T19:15:59Z",
+    "as_of": "2026-12-24T18:00:00Z",
     "gap": 80.709,
     "instrument": "NAS100",
     "levels": {
       "nearest": {
         "resistance": {
-          "distance": 21.8474,
+          "distance": 21.8477,
           "distance_pct": 0.078,
           "level": "pivot_R1",
           "price": 28025.3594
         },
         "support": {
-          "distance": 254.1624,
+          "distance": 254.1621,
           "distance_pct": 0.908,
           "level": "swing_high_0",
           "price": 27749.3496
@@ -57,10 +57,10 @@
         25725.8594
       ]
     },
-    "price": 28003.512,
-    "price_confidence": "SINGLE",
+    "price": 28003.5117,
+    "price_confidence": "STALE",
     "price_sources": [
-      "cnbc:NDX:quote"
+      "yahoo:^NDX:5m"
     ],
     "prior_session": {
       "close": 27865.0391,
@@ -75,7 +75,7 @@
     }
   },
   "XAUUSD": {
-    "as_of": "2026-12-24T19:41:10Z",
+    "as_of": "2026-12-25T00:15:11Z",
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "gap": 23.0,
     "instrument": "XAUUSD",
