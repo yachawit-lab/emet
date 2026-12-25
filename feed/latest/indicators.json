@@ -3,13 +3,13 @@
     "instrument": "BTCUSD"
   },
   "NAS100": {
-    "atr14": 644.0591,
+    "atr14": 644.0589,
     "atr14_pct": 2.3,
     "derived_from": "yahoo:^NDX:1d",
     "ema": {
-      "ema20": 27188.4609,
+      "ema20": 27188.4607,
       "ema50": 27648.5921,
-      "ema9": 27414.9289,
+      "ema9": 27414.9285,
       "state": "mixed / no clean stack"
     },
     "instrument": "NAS100",
@@ -19,9 +19,9 @@
       "kind": "us_rth"
     },
     "macd": {
-      "hist": 245.7024,
-      "macd": 57.2986,
-      "signal": -188.4038,
+      "hist": 245.7023,
+      "macd": 57.2984,
+      "signal": -188.4039,
       "state": "bullish"
     },
     "opening_range_15m": {
@@ -32,7 +32,7 @@
     },
     "rsi14": 56.75,
     "timeframe": "1d",
-    "vwap_session": 28044.9783,
+    "vwap_session": 28047.5177,
     "vwap_state": "below"
   },
   "XAUUSD": {
@@ -62,6 +62,6 @@
     "rsi14": 42.9,
     "timeframe": "1d",
     "vwap_state": "above",
-    "vwap_utc_day": 3645.8813
+    "vwap_utc_day": 3645.8822
   }
 }
