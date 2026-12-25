@@ -6,8 +6,8 @@
       "open": true
     },
     "price": {
-      "age_s": -3,
-      "as_of": "2026-12-25T17:54:08Z",
+      "age_s": -1,
+      "as_of": "2026-12-25T19:14:22Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -17,7 +17,7 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "deribit:btc_usd:index": "da9e95f3a74d504747420e2d420668dfc25270091014c5ecd4f6745c897975db"
+      "deribit:btc_usd:index": "fc60334a8bb4f2101d9d49f9f12765667b984f84fe3908deb71cddb5a09cd9c6"
     }
   },
   "NAS100": {
@@ -27,10 +27,10 @@
       "open": true
     },
     "price": {
-      "age_s": 86044,
+      "age_s": 90861,
       "as_of": "2026-12-24T18:00:00Z",
       "confidence": "STALE",
-      "note": "age 86044s exceeds intraday TTL",
+      "note": "age 90861s exceeds intraday TTL",
       "sources": [
         "yahoo:^NDX:5m"
       ],
@@ -38,8 +38,8 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "yahoo:^NDX:1d": "84943b33f77ac93f0f5593119bcc622fd0bf7a514bdfc36d70e798ba03c43d52",
-      "yahoo:^NDX:5m": "910effba9cfa9dbccb103c7a6b21c5dff94a239b8e8a2c85198894e8417a7539"
+      "yahoo:^NDX:1d": "b3ada79ad789fecfb11f90ef64839330151bedd52fb3262ecc8d877160ac3d1a",
+      "yahoo:^NDX:5m": "b7803c12b49fa9a399ab68a9066b41d124529b320d60e26dfda144389e5eae76"
     }
   },
   "XAUUSD": {
@@ -56,8 +56,8 @@
       "open": true
     },
     "price": {
-      "age_s": 22,
-      "as_of": "2026-12-25T17:53:42Z",
+      "age_s": 9,
+      "as_of": "2026-12-25T19:14:12Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -67,9 +67,9 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "gold-api:XAU:spot": "34cad560beff5d408ced13686ef28672d59b38a7c8f99da97cb59a5fe50e07ec",
-      "yahoo:GC=F:1d": "72760e65b5d9ae95db578fb639eebe8269922cea35149849f65eeb37acf13959",
-      "yahoo:GC=F:5m": "39abc98494958094de4e43533f3a837b8526fe91eb8d6f2b5ad25cb25471aecb"
+      "gold-api:XAU:spot": "37fc4c1203446a5eee6a33f2ce1a87a687022d5f8632bbddd07cdf5789cf875d",
+      "yahoo:GC=F:1d": "c396a0e93219c999732d87a1881d130965f8958e76c101b6689d4831200f15e3",
+      "yahoo:GC=F:5m": "3b6839aebcaec38f18d81eaf4ec81e0e50870e471bd06026de85701963c8c02e"
     }
   }
 }
