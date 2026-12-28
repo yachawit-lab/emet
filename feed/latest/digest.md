@@ -1,18 +1,18 @@
-# Feed digest — 2026-12-28T23:14:55Z
+# Feed digest — 2026-12-28T23:32:06Z
 
-**Desk grade: RE_ANCHOR** (schema v1, run `20261228T231455Z`)
+**Desk grade: RE_ANCHOR** (schema v1, run `20261228T233206Z`)
 
 > Feed is corroboration. The live broker print remains primary truth (playbook §2b).
 
 ## XAUUSD — MAP_ONLY
-- price: **3594.73** (SINGLE) as-of 2026-12-28T23:14:52Z
-- session: O 3609.2 H 3609.3 L 3606.6001 · gap -37.5
+- price: **3602.1299** (SINGLE) as-of 2026-12-28T23:31:52Z
+- session: O 3609.2 H 3610.2 L 3605.5 · gap -37.5
 - prior: H 3677.6001 L 3621.3999 C 3646.7
-- basis: bars (`yahoo:GC=F:1d`) run +12.07 (+33.6 bps) vs anchor
-- ATR14: 92.981 pts (2.578%) · RSI14: 40.28
+- basis: bars (`yahoo:GC=F:1d`) run +7.6701 (+21.3 bps) vs anchor
+- ATR14: 93.0596 pts (2.578%) · RSI14: 40.46
 - EMA: bearish stack (9<20<50)
-- MACD: bullish (hist 0.132)
-- VWAP (UTC day): 3611.8884 — price below
+- MACD: bullish (hist 0.3235)
+- VWAP (UTC day): 3611.8713 — price below
 - ⚠ FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not — do not read them as spot levels
 
 ## NAS100 — RE_ANCHOR
@@ -24,23 +24,23 @@
 - MACD: bullish (hist 233.6103)
 - VWAP (session): 27795.6836 — price above
 - OR15: 27652.627–27815.5215
-- ⚠ US equities closed — outside 13:30–20:00 UTC (now 23:14)
+- ⚠ US equities closed — outside 13:30–20:00 UTC (now 23:32)
 
 ## BTCUSD — MAP_ONLY
-- price: **48678.66** (SINGLE) as-of 2026-12-28T23:14:56Z
+- price: **49015.22** (SINGLE) as-of 2026-12-28T23:32:08Z
 
 ## Data gaps
 
-- `XAUUSD` **quote** — mt5:XAUUSDm:tick is 216137 min old — excluded from anchor
+- `XAUUSD` **quote** — mt5:XAUUSDm:tick is 216154 min old — excluded from anchor
 - `XAUUSD` **quote[2]** — twelvedata: TWELVEDATA_API_KEY not set
 - `XAUUSD` **daily bars[0]** — twelvedata: TWELVEDATA_API_KEY not set
 - `XAUUSD` **proxy check** — https://api.binance.com/api/v3/ticker/price?symbol=XAUTUSDT -> HTTP 451
 - `XAUUSD` **opening_range_15m** — no session open to anchor to (utc_day)
-- `NAS100` **quote** — mt5:USTECm:tick is 216140 min old — excluded from anchor
-- `NAS100` **quote** — cnbc:NDX:quote is 59 min old — excluded from anchor
-- `NAS100` **price_freshness** — US equities closed — outside 13:30–20:00 UTC (now 23:14)
+- `NAS100` **quote** — mt5:USTECm:tick is 216157 min old — excluded from anchor
+- `NAS100` **quote** — cnbc:NDX:quote is 76 min old — excluded from anchor
+- `NAS100` **price_freshness** — US equities closed — outside 13:30–20:00 UTC (now 23:32)
 - `BTCUSD` **quote[0]** — https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT -> HTTP 451
-- `BTCUSD` **quote** — mt5:BTCUSDm:tick is 214029 min old — excluded from anchor
+- `BTCUSD` **quote** — mt5:BTCUSDm:tick is 214046 min old — excluded from anchor
 - `BTCUSD` **daily bars[0]** — https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=200 -> HTTP 451
 - `BTCUSD` **intraday bars** — https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=5m&limit=288 -> HTTP 451
 - `BTCUSD` **session** — no daily bars — levels and indicators unavailable
