@@ -1,28 +1,28 @@
 {
   "BTCUSD": {
-    "as_of": "2026-12-29T20:40:25Z",
+    "as_of": "2026-12-29T20:58:37Z",
     "instrument": "BTCUSD",
-    "price": 47861.57,
+    "price": 47910.2,
     "price_confidence": "SINGLE",
     "price_sources": [
       "deribit:btc_usd:index"
     ]
   },
   "NAS100": {
-    "as_of": "2026-12-29T20:40:24Z",
+    "as_of": "2026-12-29T20:58:37Z",
     "gap": -60.0918,
     "instrument": "NAS100",
     "levels": {
       "nearest": {
         "resistance": {
-          "distance": 91.8117,
-          "distance_pct": 0.331,
+          "distance": 88.5047,
+          "distance_pct": 0.319,
           "level": "pivot_P",
           "price": 27841.8737
         },
         "support": {
-          "distance": 2.9819,
-          "distance_pct": 0.011,
+          "distance": 6.2889,
+          "distance_pct": 0.023,
           "level": "swing_high_0",
           "price": 27747.0801
         }
@@ -57,7 +57,7 @@
         25725.8594
       ]
     },
-    "price": 27750.062,
+    "price": 27753.369,
     "price_confidence": "STALE",
     "price_sources": [
       "cnbc:NDX:quote"
@@ -75,21 +75,21 @@
     }
   },
   "XAUUSD": {
-    "as_of": "2026-12-29T20:40:24Z",
+    "as_of": "2026-12-29T20:58:24Z",
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "gap": 6.0999,
     "instrument": "XAUUSD",
     "levels": {
       "nearest": {
         "resistance": {
-          "distance": 6.66,
-          "distance_pct": 0.188,
+          "distance": 8.3101,
+          "distance_pct": 0.235,
           "level": "low_5d",
           "price": 3550.2
         },
         "support": {
-          "distance": 31.173,
-          "distance_pct": 0.88,
+          "distance": 29.5229,
+          "distance_pct": 0.834,
           "level": "pivot_S3",
           "price": 3512.367
         }
@@ -124,7 +124,7 @@
         3581.6001
       ]
     },
-    "price": 3543.54,
+    "price": 3541.8899,
     "price_confidence": "SINGLE",
     "price_sources": [
       "gold-api:XAU:spot"
