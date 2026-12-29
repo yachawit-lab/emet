@@ -1,8 +1,8 @@
 {
   "BTCUSD": {
-    "as_of": "2026-12-29T02:57:53Z",
+    "as_of": "2026-12-29T14:28:11Z",
     "instrument": "BTCUSD",
-    "price": 48803.37,
+    "price": 48314.37,
     "price_confidence": "SINGLE",
     "price_sources": [
       "deribit:btc_usd:index"
@@ -10,7 +10,7 @@
   },
   "NAS100": {
     "as_of": "2026-12-28T21:00:00Z",
-    "gap": -189.4824,
+    "gap": -189.4805,
     "instrument": "NAS100",
     "levels": {
       "nearest": {
@@ -68,30 +68,30 @@
       "low": 27938.3398
     },
     "session": {
-      "high": 27949.2773,
-      "low": 27651.709,
-      "open": 27814.0273,
+      "high": 27949.2793,
+      "low": 27651.7109,
+      "open": 27814.0293,
       "source": "yahoo:^NDX:1d"
     }
   },
   "XAUUSD": {
-    "as_of": "2026-12-29T02:57:22Z",
+    "as_of": "2026-12-29T14:27:53Z",
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "gap": 6.0999,
     "instrument": "XAUUSD",
     "levels": {
       "nearest": {
         "resistance": {
-          "distance": 13.7133,
-          "distance_pct": 0.38,
-          "level": "pivot_P",
-          "price": 3619.0334
-        },
-        "support": {
-          "distance": 10.5201,
-          "distance_pct": 0.292,
+          "distance": 5.7099,
+          "distance_pct": 0.159,
           "level": "swing_low_0",
           "price": 3594.8
+        },
+        "support": {
+          "distance": 7.49,
+          "distance_pct": 0.209,
+          "level": "low_5d",
+          "price": 3581.6001
         }
       },
       "pivots": {
@@ -124,7 +124,7 @@
         3581.6001
       ]
     },
-    "price": 3605.3201,
+    "price": 3589.0901,
     "price_confidence": "SINGLE",
     "price_sources": [
       "gold-api:XAU:spot"
@@ -135,8 +135,8 @@
       "low": 3594.1001
     },
     "session": {
-      "high": 3628.0,
-      "low": 3605.5,
+      "high": 3637.7,
+      "low": 3594.7,
       "open": 3609.2,
       "source": "yahoo:GC=F:1d"
     }
