@@ -1,16 +1,16 @@
 {
   "bytes": {
-    "digest.md": 2594,
-    "indicators.json": 1575,
-    "market.json": 3228,
-    "provenance.json": 2324
+    "digest.md": 2615,
+    "indicators.json": 1577,
+    "market.json": 3233,
+    "provenance.json": 2053
   },
-  "bytes_total": 9721,
+  "bytes_total": 9478,
   "coverage": [
     {
       "field": "quote",
       "instrument": "XAUUSD",
-      "reason": "mt5:XAUUSDm:tick is 217441 min old \u2014 excluded from anchor"
+      "reason": "mt5:XAUUSDm:tick is 217702 min old \u2014 excluded from anchor"
     },
     {
       "field": "quote[2]",
@@ -35,12 +35,17 @@
     {
       "field": "quote",
       "instrument": "NAS100",
-      "reason": "mt5:USTECm:tick is 217444 min old \u2014 excluded from anchor"
+      "reason": "mt5:USTECm:tick is 217705 min old \u2014 excluded from anchor"
+    },
+    {
+      "field": "quote",
+      "instrument": "NAS100",
+      "reason": "cnbc:NDX:quote is 184 min old \u2014 excluded from anchor"
     },
     {
       "field": "price_freshness",
       "instrument": "NAS100",
-      "reason": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 20:58)"
+      "reason": "US equities closed \u2014 outside 13:30\u201320:00 UTC (now 01:20)"
     },
     {
       "field": "quote[0]",
@@ -50,7 +55,7 @@
     {
       "field": "quote",
       "instrument": "BTCUSD",
-      "reason": "mt5:BTCUSDm:tick is 215333 min old \u2014 excluded from anchor"
+      "reason": "mt5:BTCUSDm:tick is 215594 min old \u2014 excluded from anchor"
     },
     {
       "field": "daily bars[0]",
@@ -81,13 +86,13 @@
       "XAUUSD": "MAP_ONLY"
     }
   },
-  "generated_at": "2026-12-29T20:58:36Z",
+  "generated_at": "2026-12-30T01:20:03Z",
   "instruments": [
     "BTCUSD",
     "NAS100",
     "XAUUSD"
   ],
-  "run_id": "20261229T205836Z",
+  "run_id": "20261230T012003Z",
   "schema_version": 1,
   "warnings": [
     "XAUUSD: primary bar source failed, using fallback yahoo:GC=F:1d"
