@@ -4,12 +4,12 @@
   },
   "NAS100": {
     "atr14": 585.7931,
-    "atr14_pct": 2.149,
+    "atr14_pct": 2.151,
     "derived_from": "yahoo:^NDX:1d",
     "ema": {
-      "ema20": 27322.7282,
-      "ema50": 27642.0496,
-      "ema9": 27501.5686,
+      "ema20": 27320.8026,
+      "ema50": 27641.2567,
+      "ema9": 27497.5249,
       "state": "mixed / no clean stack"
     },
     "instrument": "NAS100",
@@ -19,9 +19,9 @@
       "kind": "us_rth"
     },
     "macd": {
-      "hist": 109.8979,
-      "macd": 99.219,
-      "signal": -10.6789,
+      "hist": 108.6076,
+      "macd": 97.6061,
+      "signal": -11.0014,
       "state": "bullish"
     },
     "opening_range_15m": {
@@ -30,7 +30,7 @@
       "low": 27342.7754,
       "minutes": 15
     },
-    "rsi14": 49.16,
+    "rsi14": 48.97,
     "timeframe": "1d",
     "vwap_session": 27212.7369,
     "vwap_state": "below"
