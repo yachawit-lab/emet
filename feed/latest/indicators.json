@@ -4,24 +4,24 @@
   },
   "NAS100": {
     "atr14": 585.7931,
-    "atr14_pct": 2.16,
+    "atr14_pct": 2.149,
     "derived_from": "yahoo:^NDX:1d",
     "ema": {
-      "ema20": 27309.6255,
-      "ema50": 27636.6544,
-      "ema9": 27474.053,
+      "ema20": 27322.7282,
+      "ema50": 27642.0496,
+      "ema9": 27501.5686,
       "state": "mixed / no clean stack"
     },
     "instrument": "NAS100",
     "intraday_from": "yahoo:^NDX:5m",
     "intraday_window": {
-      "bars": 55,
+      "bars": 66,
       "kind": "us_rth"
     },
     "macd": {
-      "hist": 101.118,
-      "macd": 88.2441,
-      "signal": -12.8738,
+      "hist": 109.8979,
+      "macd": 99.219,
+      "signal": -10.6789,
       "state": "bullish"
     },
     "opening_range_15m": {
@@ -30,30 +30,30 @@
       "low": 27342.7754,
       "minutes": 15
     },
-    "rsi14": 47.89,
+    "rsi14": 49.16,
     "timeframe": "1d",
-    "vwap_session": 27222.1331,
+    "vwap_session": 27212.7369,
     "vwap_state": "below"
   },
   "XAUUSD": {
     "atr14": 337.5711,
-    "atr14_pct": 9.401,
+    "atr14_pct": 9.409,
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
     "derived_from": "yahoo:GC=F:1d",
     "ema": {
-      "ema20": 3660.3273,
-      "ema50": 3794.1297,
-      "ema9": 3609.0238,
+      "ema20": 3660.0416,
+      "ema50": 3794.0121,
+      "ema9": 3608.4238,
       "state": "bearish stack (9<20<50)"
     },
     "instrument": "XAUUSD",
     "macd": {
-      "hist": -3.5613,
-      "macd": -63.5449,
-      "signal": -59.9835,
+      "hist": -3.7528,
+      "macd": -63.7842,
+      "signal": -60.0314,
       "state": "bearish"
     },
-    "rsi14": 41.52,
+    "rsi14": 41.25,
     "timeframe": "1d"
   }
 }
