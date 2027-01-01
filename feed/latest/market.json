@@ -1,8 +1,8 @@
 {
   "BTCUSD": {
-    "as_of": "2027-01-01T01:23:44Z",
+    "as_of": "2027-01-01T14:26:32Z",
     "instrument": "BTCUSD",
-    "price": 49142.77,
+    "price": 49242.33,
     "price_confidence": "SINGLE",
     "price_sources": [
       "deribit:btc_usd:index"
@@ -10,7 +10,7 @@
   },
   "NAS100": {
     "as_of": "2026-12-31T21:00:00Z",
-    "gap": -33.8887,
+    "gap": -33.8906,
     "instrument": "NAS100",
     "levels": {
       "nearest": {
@@ -41,7 +41,7 @@
         "high_5d": 28118.4492,
         "high_60d": 31170.1191,
         "low_20d": 25725.8594,
-        "low_5d": 27027.9375,
+        "low_5d": 27027.9395,
         "low_60d": 24910.4805
       },
       "swing_highs": [
@@ -68,16 +68,16 @@
       "low": 27374.3496
     },
     "session": {
-      "high": 27536.7168,
-      "low": 27027.9375,
-      "open": 27521.291,
+      "high": 27536.7207,
+      "low": 27027.9395,
+      "open": 27521.2891,
       "source": "yahoo:^NDX:1d"
     }
   },
   "XAUUSD": {
-    "as_of": "2027-01-01T01:23:28Z",
+    "as_of": "2027-01-01T14:26:29Z",
     "caveat": "FALLBACK: bars are GC=F futures ~156 bps above spot. ATR/RSI/MACD transfer across the basis; bar-derived LEVELS do not \u2014 do not read them as spot levels",
-    "gap": -3533.6001,
+    "gap": 3.7998,
     "instrument": "XAUUSD",
     "levels": {
       "nearest": {
@@ -107,9 +107,9 @@
         "high_20d": 3881.2,
         "high_5d": 3677.6001,
         "high_60d": 4242.2998,
-        "low_20d": 0.0,
-        "low_5d": 0.0,
-        "low_60d": 0.0
+        "low_20d": 3519.3999,
+        "low_5d": 3519.3999,
+        "low_60d": 3425.2
       },
       "swing_highs": [
         4157.7002,
@@ -135,9 +135,9 @@
       "low": 3524.7
     },
     "session": {
-      "high": 0.0,
-      "low": 0.0,
-      "open": 0.0,
+      "high": 3606.0,
+      "low": 3519.3999,
+      "open": 3537.3999,
       "source": "yahoo:GC=F:1d"
     }
   }
