@@ -1,11 +1,11 @@
-# Feed digest — 2027-01-01T14:26:30Z
+# Feed digest — 2027-01-01T18:58:13Z
 
-**Desk grade: RE_ANCHOR** (schema v1, run `20270101T142630Z`)
+**Desk grade: RE_ANCHOR** (schema v1, run `20270101T185813Z`)
 
 > Feed is corroboration. The live broker print remains primary truth (playbook §2b).
 
 ## XAUUSD — MAP_ONLY
-- price: **3577.6299** (SINGLE) as-of 2027-01-01T14:26:29Z
+- price: **3577.6299** (SINGLE) as-of 2027-01-01T18:58:00Z
 - session: O 3537.3999 H 3606.0 L 3519.3999 · gap +3.7998
 - prior: H 3583.0 L 3524.7 C 3533.6001
 - basis: bars (`yahoo:GC=F:1d`) run +19.0701 (+53.3 bps) vs anchor
@@ -25,20 +25,20 @@
 - OR15: 27342.7754–27533.1445
 
 ## BTCUSD — MAP_ONLY
-- price: **49242.33** (SINGLE) as-of 2027-01-01T14:26:32Z
+- price: **48972.4** (SINGLE) as-of 2027-01-01T18:58:15Z
 
 ## Data gaps
 
-- `XAUUSD` **quote** — mt5:XAUUSDm:tick is 221369 min old — excluded from anchor
+- `XAUUSD` **quote** — mt5:XAUUSDm:tick is 221640 min old — excluded from anchor
 - `XAUUSD` **quote[2]** — twelvedata: TWELVEDATA_API_KEY not set
 - `XAUUSD` **daily bars[0]** — twelvedata: TWELVEDATA_API_KEY not set
 - `XAUUSD` **intraday bars** — yahoo: unexpected payload for GC=F: 'timestamp'
 - `XAUUSD` **proxy check** — https://api.binance.com/api/v3/ticker/price?symbol=XAUTUSDT -> HTTP 451
 - `XAUUSD` **vwap** — no intraday source — VWAP and OR unavailable
-- `NAS100` **quote** — mt5:USTECm:tick is 221372 min old — excluded from anchor
-- `NAS100` **quote** — cnbc:NDX:quote is 1107 min old — excluded from anchor
+- `NAS100` **quote** — mt5:USTECm:tick is 221643 min old — excluded from anchor
+- `NAS100` **quote** — cnbc:NDX:quote is 1378 min old — excluded from anchor
 - `BTCUSD` **quote[0]** — https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT -> HTTP 451
-- `BTCUSD` **quote** — mt5:BTCUSDm:tick is 219260 min old — excluded from anchor
+- `BTCUSD` **quote** — mt5:BTCUSDm:tick is 219532 min old — excluded from anchor
 - `BTCUSD` **daily bars[0]** — https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1d&limit=200 -> HTTP 451
 - `BTCUSD` **intraday bars** — https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=5m&limit=288 -> HTTP 451
 - `BTCUSD` **session** — no daily bars — levels and indicators unavailable

@@ -7,7 +7,7 @@
     },
     "price": {
       "age_s": -1,
-      "as_of": "2027-01-01T14:26:32Z",
+      "as_of": "2027-01-01T18:58:15Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -17,7 +17,7 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "deribit:btc_usd:index": "73fa0bbeb1c3fb77bf3f0e79386a49ad7ccb168a74b4e568cc2c36d37f5a4bb8"
+      "deribit:btc_usd:index": "1e366af72db90c95d857b0920f1fea963ea550874495340624ce896aa804e341"
     }
   },
   "NAS100": {
@@ -27,10 +27,10 @@
       "open": true
     },
     "price": {
-      "age_s": 62790,
+      "age_s": 79093,
       "as_of": "2026-12-31T21:00:00Z",
       "confidence": "STALE",
-      "note": "age 62790s exceeds intraday TTL",
+      "note": "age 79093s exceeds intraday TTL",
       "sources": [
         "yahoo:^NDX:5m"
       ],
@@ -38,8 +38,8 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "yahoo:^NDX:1d": "469a7049e0a45e2843c3e7aa7428b41a1d73a3e4ecd92c04405ee9fd2c65a290",
-      "yahoo:^NDX:5m": "9c51349391c47b79f3d9d8fef50338dcfd0a83e50a5aa12ad4d0f4cb86b2bf73"
+      "yahoo:^NDX:1d": "43da43792dd68480bf1e17d98c4a1c7c789984688b9abed9b88a3f5e186d6956",
+      "yahoo:^NDX:5m": "ef2a66fe43e51d6b9b42f3b8ade0bce7f9adb07ebd6856c8e4538d3cb0bf6b5f"
     }
   },
   "XAUUSD": {
@@ -56,8 +56,8 @@
       "open": true
     },
     "price": {
-      "age_s": 1,
-      "as_of": "2027-01-01T14:26:29Z",
+      "age_s": 13,
+      "as_of": "2027-01-01T18:58:00Z",
       "confidence": "SINGLE",
       "note": "single source \u2014 not corroborated",
       "sources": [
@@ -67,8 +67,8 @@
       "unit": "price"
     },
     "raw_hashes": {
-      "gold-api:XAU:spot": "3affb54ca265401e759791ef61f7c23190c6247e2993e0112afc7e6b5f17402f",
-      "yahoo:GC=F:1d": "87e4c8122dbf57aa9d2c327f8acb314f2b594f7d127fb2c073f0df5ef4ce0145"
+      "gold-api:XAU:spot": "b9bbd4f1a6c9a5daa6ceb07471172e51910a8dd8f40e25941b30ae82b37c654c",
+      "yahoo:GC=F:1d": "2e79b42903dbe1a0709f1d6680a778f51b1b6c60618d3d79890827a01474b314"
     }
   }
 }
